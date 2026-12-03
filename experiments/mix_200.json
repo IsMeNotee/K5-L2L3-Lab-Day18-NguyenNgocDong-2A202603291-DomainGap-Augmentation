@@ -1,0 +1,13 @@
+{
+  "note": "So với real_only, thêm 200 ảnh mô phỏng ban ngày để đo ảnh hưởng của dữ liệu gần điều kiện chụp ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 200,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

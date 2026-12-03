@@ -1,0 +1,16 @@
+{
+  "note": "Thêm mosaic vào cấu hình lật ngang có thể cải thiện khả năng phát hiện vật thể nhỏ.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

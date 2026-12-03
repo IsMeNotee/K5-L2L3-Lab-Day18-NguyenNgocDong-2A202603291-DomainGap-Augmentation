@@ -1,0 +1,13 @@
+{
+  "note": "Giảm từ 200 xuống 100 ảnh mô phỏng có thể giúp giảm chênh lệch miền khi giữ nguyên 30 ảnh thật.",
+  "real": 1,
+  "synth": {
+    "count": 100,
+    "night": 0
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

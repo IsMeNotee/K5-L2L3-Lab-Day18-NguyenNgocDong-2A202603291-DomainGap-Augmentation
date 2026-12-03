@@ -1,0 +1,83 @@
+{
+  "name": "mix_100_flip_mosaic",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Thêm mosaic vào cấu hình lật ngang có thể cải thiện khả năng phát hiện vật thể nhỏ.",
+    "real": 1,
+    "synth": {
+      "count": 100,
+      "night": 0
+    },
+    "augment": {
+      "fliplr": 0.5,
+      "mosaic": 0.5
+    },
+    "offline": {},
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 0
+  },
+  "device": "cpu",
+  "train_seconds": 779,
+  "labels": "5e233aa890e8",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 30,
+        "tp": 13,
+        "fp": 5,
+        "ap50": 54.8,
+        "recall": 43.3,
+        "precision": 72.2
+      },
+      "car": {
+        "support": 109,
+        "tp": 66,
+        "fp": 15,
+        "ap50": 69.6,
+        "recall": 60.6,
+        "precision": 81.5
+      },
+      "all": {
+        "support": 139,
+        "tp": 79,
+        "fp": 20,
+        "ap50": 62.2,
+        "recall": 56.8,
+        "precision": 79.8
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 25,
+        "fp": 3,
+        "ap50": 99.5,
+        "recall": 96.2,
+        "precision": 89.3
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 1,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 95.7
+      },
+      "all": {
+        "support": 48,
+        "tp": 47,
+        "fp": 4,
+        "ap50": 99.8,
+        "recall": 97.9,
+        "precision": 92.2
+      }
+    }
+  }
+}
